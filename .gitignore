@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+.vscode/
+.idea/
+outputs/
